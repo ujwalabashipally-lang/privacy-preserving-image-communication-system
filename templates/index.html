@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SecureImage</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+<div class="logo">SecureImage</div>
+
+<div class="nav-links">
+<a href="/encode_page">Encode</a>
+<a href="/decode_page">Decode</a>
+</div>
+</nav>
+
+<section class="hero">
+<h1>Privacy-Preserving Image Communication System</h1>
+<p class="subtitle">Hide secret messages inside images securely.</p>
+
+<div class="hero-buttons">
+<a href="/encode_page">
+<button class="big-btn encode hero-btn">Encode</button>
+</a>
+
+<a href="/decode_page">
+<button class="big-btn decode hero-btn">Decode</button>
+</a>
+</div>
+</section>
+
+<!-- HOW TO USE -->
+<section class="how-to">
+<h2>How to Use</h2>
+
+<div class="steps">
+<div class="step">
+<h3>Encode</h3>
+<p>Upload an image, enter your secret message and password, then download the encoded image.</p>
+</div>
+
+<div class="step">
+<h3>Decode</h3>
+<p>Upload the encoded image and enter the correct password to reveal the hidden message.</p>
+</div>
+
+<div class="step">
+<h3>Security</h3>
+<p>Your message is hidden inside image pixels using steganography.</p>
+</div>
+</div>
+
+</section>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

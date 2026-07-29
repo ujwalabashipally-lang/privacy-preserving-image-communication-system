@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Decode</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+</head>
+
+<body>
+
+<div id="particles-js"></div>
+
+<nav>
+<div class="logo">SecureImage</div>
+
+<div class="nav-links">
+<a href="/home">Home</a>
+<a href="/encode_page">Encode</a>
+</div>
+</nav>
+
+<div class="form-container">
+
+<h2>Decode Message</h2>
+
+<!-- ERROR MESSAGE -->
+{% if error %}
+<p class="error">{{ error }}</p>
+{% endif %}
+
+<form action="/decode" method="POST" enctype="multipart/form-data">
+
+<!-- DRAG & DROP -->
+<div class="drop-area" id="drop-area">
+<p>Drag & Drop Image Here or Click to Upload</p>
+<input type="file" name="image" id="fileInput" accept="image/*" required>
+</div>
+
+<!-- IMAGE PREVIEW -->
+<img id="preview">
+
+<!-- PASSWORD -->
+<input type="password" name="password" placeholder="Enter password" required>
+
+<!-- BUTTON -->
+<button class="big-btn decode">Decode</button>
+
+</form>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

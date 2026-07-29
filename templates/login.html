@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+</head>
+
+<body>
+    <section class="hero">
+<h1>Privacy-Preserving Image Communication System</h1>
+</section>
+
+<div id="particles-js"></div>
+
+<div class="login-container">
+
+<h1>SecureImage</h1>
+
+<form action="/login" method="POST">
+<input type="text" name="username" placeholder="Username" required>
+<input type="password" name="password" placeholder="Password" required>
+<button class="btn encode">Login</button><br><br>
+</form>
+
+<a href="/register_page">Create Account</a>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
